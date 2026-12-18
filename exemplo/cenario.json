@@ -1,0 +1,8 @@
+{
+  "distance_mkm": 225,
+  "sol_hours": 24.65,
+  "drive_m_per_sol": 120,
+  "target_m": 850,
+  "power_w": 110,
+  "data_mbit_per_sol": 250
+}
